@@ -1,6 +1,6 @@
 # Hi, I'm Bhagyashree Makhija 👋
 
-Entry-level Software Engineer (MCA, 2026) with internship experience in enterprise application development at Sagitec Solutions. I work with Python, Java, C#, SQL, Django, and ASP.NET MVC, and enjoy building web applications, REST APIs, and AI-powered solutions. I'm seeking a Software Developer role.
+Entry-level Software Engineer (MCA, 2026) with internship experience in enterprise application development at Sagitec Solutions. I work with Python, Devops, Core Java, C#, SQL, Django, and ASP.NET MVC, and enjoy building web applications, REST APIs, and AI-powered solutions. I'm seeking a Software Developer role.
 
 ## Connect
 
