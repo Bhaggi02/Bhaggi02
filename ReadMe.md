@@ -4,24 +4,19 @@ Software & DevOps Engineer (MCA '26) with hands-on internship experience in ente
 
 🔗 Connect With Me
 
-• 💼 LinkedIn: linkedin.com/in/bhagyashree-makhija-a59912227
+• 💼 LinkedIn: [https://linkedin.com/in/bhagyashree-makhija-a59912227](https://linkedin.com/in/bhagyashree-makhija-a59912227)
 
-• 🌐 Portfolio: View Live Portfolio 
+• 🌐 Portfolio: [https://portfolio-eta-umber-aq519d7ljk.vercel.app](https://portfolio-eta-umber-aq519d7ljk.vercel.app)
 
 🛠️ Core Tech Stack
 
 
-Category	Technologies
-Languages
-	Python, Core Java, C#, JavaScript, SQL
-Backend & Frameworks
-	Django, FastAPI, ASP.NET MVC, REST APIs
-DevOps & Cloud
-	Linux, Docker, Git, GitHub Actions (CI/CD), AWS, Kubernetes
-Databases & Tools
-	PostgreSQL, MySQL, MongoDB, Postman
-
-🛠️ Core Tech StackExport to Sheets
+Category | Technologies
+--- | ---
+Languages | Python, Core Java, C#, JavaScript, SQL
+Backend & Frameworks | Django, FastAPI, ASP.NET MVC, REST APIs
+DevOps & Cloud | Linux, Docker, Git, GitHub Actions (CI/CD), AWS, Kubernetes
+Databases & Tools | PostgreSQL, MySQL, MongoDB, Postman
 
 🚀 Featured Projects
 
