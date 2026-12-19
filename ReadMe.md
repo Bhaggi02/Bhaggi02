@@ -1,21 +1,30 @@
-# Hi, I'm Bhagyashree Makhija 👋
+Hi, I'm Bhagyashree Makhija 👋
 
-Entry-level Software Engineer (MCA, 2026) with internship experience in enterprise application development at Sagitec Solutions. I work with Python, Devops, Core Java, C#, SQL, Django, and ASP.NET MVC, and enjoy building web applications, REST APIs, and AI-powered solutions. I'm seeking a Software Developer role.
+Software & DevOps Engineer (MCA '26) with hands-on internship experience in enterprise application development at Sagitec Solutions. I build scalable full-stack web applications, REST APIs, and automated cloud/CI-CD workflows using Python, Java, C#, Docker, Linux, and AWS.
 
-## Connect
+🔗 Connect With Me
 
-- 🌐 [View my portfolio](https://portfolio-eta-umber-aq519d7ljk.vercel.app)
-- 💻 [Browse the portfolio source code](https://github.com/Bhaggi02/portfolio)
-- 💼 [Connect on LinkedIn](https://www.linkedin.com/in/bhagyashree-makhija-a59912227/)
+• 💼 LinkedIn: linkedin.com/in/bhagyashree-makhija-a59912227
+• 🌐 Portfolio: View Live Portfolio (agar portfolio ka alag link hai toh yahan update karein)
 
-## Tech I work with
+🛠️ Core Tech Stack
 
-C#, CSS, Java, HTML, JavaScript, Markdown, Python, AWS, .NET, FastAPI, MySQL, MongoDB, SQLite, PostgreSQL, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Matplotlib, Git, GitHub Actions, Docker, Kubernetes, Power BI, and Postman.
 
-## GitHub stats
+Category	Technologies
+Languages
+	Python, Core Java, C#, JavaScript, SQL
+Backend & Frameworks
+	Django, FastAPI, ASP.NET MVC, REST APIs
+DevOps & Cloud
+	Linux, Docker, Git, GitHub Actions (CI/CD), AWS, Kubernetes
+Databases & Tools
+	PostgreSQL, MySQL, MongoDB, Postman
 
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=Bhaggi02&theme=radical&hide_border=true&include_all_commits=false&count_private=false)
+🛠️ Core Tech StackExport to Sheets
 
-![GitHub streak](https://streak-stats.demolab.com/?user=Bhaggi02&theme=radical&hide_border=true)
+🚀 Featured Projects
 
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Bhaggi02&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+• mr-hyre-advanced: AI-powered recruitment and candidate screening platform built with TypeScript.
+• AI-Powered-Smart-Email-Classifier: Automated enterprise email routing and NLP classification system using Python & ML.
+• realtime-vehicle-analytics-pipeline: End-to-end real-time vehicle telemetry and traffic analytics data pipeline.
+• DevOps-Learning: Daily hands-on Linux administration, shell scripting, Docker, and CI/CD automation labs.
