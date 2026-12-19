@@ -5,7 +5,8 @@ Software & DevOps Engineer (MCA '26) with hands-on internship experience in ente
 🔗 Connect With Me
 
 • 💼 LinkedIn: linkedin.com/in/bhagyashree-makhija-a59912227
-• 🌐 Portfolio: View Live Portfolio (agar portfolio ka alag link hai toh yahan update karein)
+
+• 🌐 Portfolio: View Live Portfolio 
 
 🛠️ Core Tech Stack
 
